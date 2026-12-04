@@ -192,8 +192,8 @@ export default function HomePage() {
             <a href="#security">Security</a>
           </nav>
           <div className="header-actions">
-            <a className="login-link" href="#get-started">Log in</a>
-            <a className="button button-small button-dark" href="#get-started">Start Planning <Icon name="arrow" /></a>
+            <a className="login-link" href="/login">Log in</a>
+            <a className="button button-small button-dark" href="/login">Start Planning <Icon name="arrow" /></a>
           </div>
           <details className="mobile-menu">
             <summary aria-label="Open navigation menu"><span /><span /></summary>
@@ -202,8 +202,8 @@ export default function HomePage() {
               <a href="#how-it-works">How It Works</a>
               <a href="#guest-experience">Guest Experience</a>
               <a href="#security">Security</a>
-              <a href="#get-started">Log in</a>
-              <a className="mobile-menu-cta" href="#get-started">Start Planning <Icon name="arrow" /></a>
+              <a href="/login">Log in</a>
+              <a className="mobile-menu-cta" href="/login">Start Planning <Icon name="arrow" /></a>
             </nav>
           </details>
         </div>
@@ -216,7 +216,7 @@ export default function HomePage() {
             <h1>One Wedding.<br /><em>One Shared Journey.</em></h1>
             <p className="hero-description">The collaborative digital workspace uniting couples and both families in complete harmony.</p>
             <div className="hero-actions">
-              <a className="button button-dark" href="#get-started">Create Your Wedding <Icon name="arrow" /></a>
+              <a className="button button-dark" href="/login">Create Your Wedding <Icon name="arrow" /></a>
               <a className="button button-outline" href="#how-it-works">Explore How It Works</a>
             </div>
             <div className="hero-stats" aria-label="Platform statistics">
@@ -415,7 +415,7 @@ export default function HomePage() {
           <p className="eyebrow">BEGIN YOUR WORKSPACE</p>
           <h2>Your wedding deserves<br /><em>a beautiful plan.</em></h2>
           <p className="closing-description">Join thousands of couples and families planning the celebration of their lives in one shared workspace.</p>
-          <a className="button button-light" href="#top">Start Your Wedding Journey <Icon name="arrow" /></a>
+          <a className="button button-light" href="/login">Start Your Wedding Journey <Icon name="arrow" /></a>
           <span className="closing-note">Made for two of you, and everyone you love.</span>
         </div>
       </section>

@@ -24,6 +24,10 @@ __pycache__/
 .ruff_cache/
 .coverage
 htmlcov/
+*.tsbuildinfo
+
+# Local MongoDB Community Server and development database files
+.local-mongodb/
 
 # Local environment files; keep example templates in Git
 .env
