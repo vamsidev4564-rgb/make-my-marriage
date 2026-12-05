@@ -1,3 +1,4 @@
+import logging
 from threading import Lock
 
 from fastapi import HTTPException
@@ -5,6 +6,8 @@ from pymongo import MongoClient
 from pymongo.errors import PyMongoError
 
 from app.core.config import settings
+
+logger = logging.getLogger(__name__)
 
 client = MongoClient(
     settings.mongodb_uri,
@@ -45,6 +48,7 @@ def get_database():
                     _indexes_ready = True
         return database
     except PyMongoError as error:
+        logger.error("MongoDB initialization failed (%s)", type(error).__name__)
         raise HTTPException(
             status_code=503,
             detail="The wedding workspace database is unavailable. Start MongoDB and try again.",
