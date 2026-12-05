@@ -8,7 +8,7 @@ from app.core.config import settings
 
 client = MongoClient(
     settings.mongodb_uri,
-    serverSelectionTimeoutMS=1500,
+    serverSelectionTimeoutMS=5000,
     tz_aware=True,
 )
 _index_lock = Lock()
