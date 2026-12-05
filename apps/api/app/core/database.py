@@ -48,7 +48,12 @@ def get_database():
                     _indexes_ready = True
         return database
     except PyMongoError as error:
-        logger.error("MongoDB initialization failed (%s)", type(error).__name__)
+        logger.error(
+            "MongoDB initialization failed (%s, code=%s, codeName=%s)",
+            type(error).__name__,
+            getattr(error, "code", None),
+            getattr(error, "code_name", None),
+        )
         raise HTTPException(
             status_code=503,
             detail="The wedding workspace database is unavailable. Start MongoDB and try again.",
