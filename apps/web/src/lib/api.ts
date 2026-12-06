@@ -1,5 +1,5 @@
-const API_BASE_URL =
-  process.env.NEXT_PUBLIC_API_BASE_URL ?? "http://localhost:8000/api/v1";
+// Requests stay on the web origin; next.config.ts proxies them to the API.
+const API_BASE_URL = "/api/v1";
 
 export type User = { id: string; email: string };
 
